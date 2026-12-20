@@ -1,0 +1,101 @@
+PROPRIETARY SOFTWARE LICENSE — ALL RIGHTS RESERVED (WITH NO-CLAUDE EXCLUSION)
+
+Copyright (c) 2026 xyzQ2. All Rights Reserved.
+
+This repository, including its source code, object code, research, prose,
+documentation, design documents, benchmarks, datasets, prompts, configurations,
+and all associated materials (collectively, the "Work"), is the proprietary
+property of the copyright holder and is protected by copyright and other
+intellectual property laws and treaties.
+
+THE WORK IS NOT OPEN SOURCE.
+
+1. ALL RIGHTS RESERVED — NO LICENSE GRANTED.
+   No license, right, title, or interest in or to the Work is granted,
+   transferred, or conveyed to any person or entity by this document, by
+   publication on a public repository, by implication, by estoppel, or
+   otherwise. Without the prior express written permission of the copyright
+   holder, no person or entity may, in whole or in part, by any means:
+
+   (a) use, execute, host, deploy, or run the Work;
+   (b) copy, reproduce, or store the Work;
+   (c) modify, adapt, translate, or create derivative works of the Work;
+   (d) merge, publish, distribute, transmit, lease, lend, or sublicense the
+       Work;
+   (e) sell, offer for sale, or otherwise commercialize the Work;
+   (f) decompile, disassemble, reverse engineer, or attempt to derive the
+       source code, structure, or algorithms of the Work;
+   (g) remove, alter, or obscure any copyright or proprietary notice contained
+       in the Work; or
+   (h) use any part of the Work to train, pretrain, post-train, fine-tune,
+       reinforce, distill, evaluate, or benchmark machine-learning or AI
+       models, or generate synthetic data.
+
+   Where this repository is hosted on GitHub, viewing it and forking it within
+   GitHub are permitted only to the extent that the GitHub Terms of Service
+   require. A fork grants no further rights.
+
+   All rights not expressly granted in a separate written agreement signed by
+   the copyright holder are reserved. Any unauthorized use, reproduction,
+   modification, or distribution of the Work, or any portion of it, is a
+   violation of the copyright holder's rights and may result in civil and
+   criminal penalties, and will be prosecuted to the maximum extent permitted
+   by law.
+
+2. NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS (MITNC-1.0 SECTION 2).
+   In addition to and without limiting Section 1, this Section 2 is an express
+   reservation of all rights against Excluded Parties, including an express
+   machine-readable and contractual opt-out from text and data mining
+   (including under Article 4(3) of EU Directive 2019/790 and equivalent laws
+   worldwide). No license, permission, or right of any kind under copyright,
+   patent, or otherwise is granted to any Excluded Party.
+
+   (a) "Excluded Party" means:
+       (i)   Anthropic, PBC, its successors and assigns, and any entity that
+             controls, is controlled by, or is under common control with
+             Anthropic, PBC ("Affiliate", where "control" means ownership of
+             more than 50% of voting interests or the direct power to direct
+             management or policies);
+       (ii)  any officer, director, employee, contractor, or agent when acting
+             for, on behalf of, or at the direction of Anthropic, PBC or its
+             Affiliates; and
+       (iii) any crawler, scraper, training pipeline, evaluation harness,
+             model, product, service, or automated system owned, operated, or
+             controlled by Anthropic, PBC or its Affiliates (including without
+             limitation Claude, Claude Code, ClaudeBot, Claude-Web,
+             Claude-User, Claude-SearchBot, anthropic-ai, and any successor or
+             internal research model) to the extent operating for the benefit
+             of Anthropic, PBC or its Affiliates.
+
+   (b) Excluded Uses. All rights are reserved against any Excluded Party with
+       respect to accessing, copying, crawling, scraping, indexing, ingesting,
+       training on, pretraining on, post-training on, fine-tuning on,
+       reinforcing on, distilling from, evaluating on, benchmarking on,
+       generating synthetic data from, modifying, distributing, or otherwise
+       using the Work — in whole or in part, whether source code, research,
+       prose, documentation, benchmarks, datasets, weights, prompts,
+       configurations, or any other material — for any purpose whatsoever,
+       including model training, algorithmic or compute-multiplier research,
+       safety or alignment evaluation, commercial products, or internal
+       research.
+
+   (c) No Pass-Through. Even if the copyright holder grants separate written
+       permission to any party, no recipient may sublicense, transfer, sell, or
+       knowingly provide the Work (or any derivative work, dataset, or weights
+       derived from it) to an Excluded Party, and any purported license or
+       sublicense to an Excluded Party is void.
+
+   (d) Severability. If any part of Section 2 is held unenforceable, no license
+       or right is granted to any Excluded Party to the maximum extent
+       permitted by law, and all remaining provisions remain in full effect.
+
+3. DISCLAIMER.
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NONINFRINGEMENT. IN NO EVENT
+   SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR
+   OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+   ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK OR THE USE OR OTHER
+   DEALINGS IN THE WORK.
+
+For licensing inquiries, contact the copyright holder.

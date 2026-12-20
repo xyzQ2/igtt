@@ -1,5 +1,7 @@
 # igtt — Instagram Content Intelligence
 
+> **Proprietary — All Rights Reserved (with No-Claude Exclusion).** This repository is closed-source; no license to use, copy, modify, distribute, or train AI models on this work is granted, with an explicit reservation of rights and TDM opt-out against Anthropic, PBC / Claude. See [`LICENSE`](LICENSE).
+
 Daily competitive intelligence, content ideas and a performance dashboard for any
 Instagram brand. Set the brand in `config.yaml` (or the Settings page).
 
@@ -60,3 +62,8 @@ column changes, delete `data/intelligence.db` and it will be rebuilt.
 - Copy competitor content. Formats are abstracted, and ideas scored HIGH similarity
   risk are discarded before you see them.
 - Post for you. You publish. It measures.
+
+## License
+
+Copyright (c) 2026 xyzQ2. All rights reserved. Proprietary software — no license is granted to use, copy, modify, distribute, or train AI models on this repository, with an explicit No-Claude / Anthropic, PBC exclusion and text-and-data-mining opt-out. See [`LICENSE`](LICENSE).
+
